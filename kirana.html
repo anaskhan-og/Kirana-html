@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--meta gives information and charset is character set like code book and UTF-8 is a value it is an common code-book-->
+    <meta charset="UTF-8">
+<!--The below tag is use to make the website devices friendly-->
+    <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+    <title>My Grocery Store</title>
+<!--The below tag helps us to set the URL for all Target Describe Where we want to open it self describe that we want to open the URL on a same tab-->
+    <base target="_self">
+<!--link tag is use to link outside files-->
+    <link rel="stylesheet" href="style.css">
+<!--style is use to do designing-->
+    <style>
+        td,th{padding: 6px 12px;}
+    </style>
+    <!--padding=text and border space-->
+</head>
+
+<body>
+
+<dialog open><!--dialog tag is use to show popup-->
+    <p>Welcome To My Grocery Store!</p>
+    <form method="dialog">
+        <button>Close</button>
+    </form>
+</dialog>
+<header>
+<h1>My Store</h1>
+<p>Fresh Item,<b>Fair Price</b>, Right In Your Neighbourhood.</p>
+
+<img src="dukan.jpg" alt="My Store" width="300" usemap="#shopmap">
+<map name="shopmap">
+    <!--This tages are use to make the picture clickable like at this cords we can access the product URL and contact URL-->
+    <area shape="rect" coords="0,0,150,150" href="#products" alt="Products">
+    <area shape="rect" coords="150,0,300,150" href="#contact" alt="Contact">
+</map>
+<br><br>
+
+<a href="#products">Products</a>
+<a href="#about">About Us</a>
+<a href="#contact">Contact</a>
+</header>
+
+<hr>
+<div id="products">
+    <!--div helps you to group many tags together
+        id=value/name.-->
+<h2 >"Products"</h2>
+<!--Below tag is use for determine the space of table border-->
+<table border="1">
+    <!--Colgroup=To store the column in a Group,which helps in designing-->
+    <colgroup>
+    <!--col introduces each and every columns of table-->
+    <col style="background-color:#f2f2f2">
+    <col>
+    <col>
+    </colgroup>
+    <!--table body it helps us to maintain the rows in a group-->
+    <tbody>
+    <!--tr=Table Rows-->
+    <tr>
+        <!--th=Table Header-->
+        <th>Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+    </tr>
+    <tr>
+        <!--td=table data-->
+        <td>Rice 1kg</td>
+        <td>60</td>
+        <td>100</td>
+    </tr>
+    <tr>
+        <td>Sugar 1kg</td>
+        <td>45</td>
+        <td>80</td>
+    </tr>
+    <tr>
+        <td>Tea Powder</td>
+        <td>120</td>
+        <td>40</td>
+    </tr>
+    </tbody>
+</table>
+</div>
+
+<hr>
+
+<article id="about">
+    <h2>About Us</h2>
+    <h3>Why Choose Us?</h3>
+    <h4>Quality</h4>
+    <h5>Price</h5>
+    <h6>Service</h6>
+
+    <p>We Sell <i>EveryDay Items</i> At Fair Price.<mark>Todays Offer:Rice AT Rupees 60!</mark></p>
+    <ul>
+    <li>Fresh Products</li>
+    <li>Fair Price</li>
+    <li>Home Delivery</li>
+</ul>
+<p>Our motto:<q>Quality First</q>-<cite>My Grocery Store</cite></p>
+</article>
+
+<hr>
+<div id="contact">
+    <h2>Contact</h2>
+    <form action="#" method="GET">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="phone">Phone:</label>
+        <input type="text" id="phone" name="phone"><br><br>
+
+        <button type="submit">Send</button>
+    </form>
+</div>
+<hr>
+<footer>
+    <address>
+        K.G.N Grocery Store<br>
+        Near Grampanchayat,Vangani<br>
+        Phone:8879234605
+    </address>
+</footer>
+
+</body>
+</html>
